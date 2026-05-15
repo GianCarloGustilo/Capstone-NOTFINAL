@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.capstone.controller.LoginController"
+            style="-fx-background-color: #0B1117;">
+    <center>
+        <HBox alignment="CENTER" spacing="34" style="-fx-padding: 48;">
+            <VBox spacing="14" prefWidth="360">
+                <Label text="CoreStock"
+                       style="-fx-text-fill: #6EE7B7; -fx-font-size: 34; -fx-font-weight: bold;"/>
+                <Label text="Smart Inventory Management for company stock, sales, and audit logs."
+                       wrapText="true"
+                       style="-fx-text-fill: #D9E6F2; -fx-font-size: 16;"/>
+                <Region prefHeight="14"/>
+                <Label text="Built for businesses that need clear inventory control."
+                       wrapText="true"
+                       style="-fx-text-fill: #8FA3B8; -fx-font-size: 13;"/>
+            </VBox>
+
+            <VBox spacing="14" prefWidth="380"
+                  style="-fx-background-color: #102033; -fx-background-radius: 10; -fx-border-color: #1D334B; -fx-border-radius: 10; -fx-padding: 30;">
+                <Label text="Sign In"
+                       style="-fx-text-fill: #F5F7FA; -fx-font-size: 25; -fx-font-weight: bold;"/>
+                <Label text="Use your staff or admin account."
+                       style="-fx-text-fill: #8FA3B8; -fx-font-size: 13;"/>
+
+                <Label text="Username" style="-fx-text-fill: #D9E6F2;"/>
+                <TextField fx:id="usernameField" promptText="admin"/>
+
+                <Label text="Password" style="-fx-text-fill: #D9E6F2;"/>
+                <PasswordField fx:id="passwordField" promptText="Password" onAction="#onLogin"/>
+
+                <Button text="Login" onAction="#onLogin" maxWidth="Infinity"
+                        style="-fx-background-color: #6EE7B7; -fx-text-fill: #062016; -fx-font-weight: bold; -fx-background-radius: 8; -fx-padding: 11;"/>
+
+                <Button text="Create account" onAction="#onCreateAccountLink" maxWidth="Infinity"
+                        style="-fx-background-color: transparent; -fx-text-fill: #D9E6F2; -fx-border-color: #314256; -fx-border-radius: 8; -fx-padding: 10;"/>
+            </VBox>
+        </HBox>
+    </center>
+</BorderPane>
